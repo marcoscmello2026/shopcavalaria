@@ -7,7 +7,7 @@
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body { font-family: system-ui, Arial, sans-serif; background: #0f0f17; color: #fff; }
-  header img { display: block; width: 100%; max-width: 1400px; height: auto; margin: 0 auto; }
+  header img { display: block; width: 100%; height: auto; }
   h1 { font-size: clamp(1.6rem, 5vw, 2.4rem); text-transform: uppercase; margin-bottom: 16px; }
   main { max-width: 700px; margin: 0 auto; padding: 32px 16px; text-align: center; }
   h2 { font-size: 1.8rem; margin-bottom: 16px; }
@@ -24,6 +24,9 @@
   #contagem div { flex: 1; max-width: 100px; padding: 12px 4px; border: 1px solid #f5b719; border-radius: 10px; }
   #contagem b { display: block; font-size: 2rem; color: #f5b719; font-variant-numeric: tabular-nums; }
   #contagem span { font-size: .75rem; text-transform: uppercase; }
+  footer { padding: 24px 16px; text-align: center; border-top: 1px solid #2a2a38; }
+  footer a { color: #f5b719; font-weight: bold; text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -45,6 +48,10 @@
   <p><strong>13 de dezembro de 2026, às 14h</strong><br>Estádio Joia da Princesa - Feira de Santana</p>
   <button type="button" id="comprar">Comprar ingresso</button>
 </main>
+
+<footer>
+  Siga no Instagram: <a href="https://www.instagram.com/cavalariafa/" target="_blank" rel="noopener">@cavalariafa</a>
+</footer>
 
 <script>
   // Cole aqui o link do checkout (https://...)
